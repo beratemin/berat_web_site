@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <!-- Temel meta etiketleri -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Berat Emin Hiçyılmaz - Yazılım geliştirici ve teknoloji meraklısı öğrenci portfolyosu">
+    <meta name="author" content="Berat Emin Hiçyılmaz">
+    <meta name="theme-color" content="#0a0a12">
+
+    <title>Berat Emin Hiçyılmaz | Yazılım Geliştirici</title>
+
+    <!-- Google Fonts - Modern tipografi -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome ikonları -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Ana stil dosyası -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Sayfa yükleme animasyonu -->
+    <div id="loader" class="loader" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="loader-bracket">&lt;</span>
+                <span class="loader-text">BEH</span>
+                <span class="loader-bracket">/&gt;</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-status">Yükleniyor...</p>
+        </div>
+    </div>
+
+    <!-- Animasyonlu arka plan daireleri -->
+    <div class="bg-circles" aria-hidden="true">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="circle circle-4"></div>
+        <div class="circle circle-5"></div>
+    </div>
+
+    <!-- Blur efekt katmanları -->
+    <div class="bg-blur bg-blur-1" aria-hidden="true"></div>
+    <div class="bg-blur bg-blur-2" aria-hidden="true"></div>
+
+    <!-- Sticky navigasyon -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Ana navigasyon">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Berat</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link active">Ana Sayfa</a></li>
+                <li><a href="#about" class="nav-link">Hakkımda</a></li>
+                <li><a href="#skills" class="nav-link">Yetenekler</a></li>
+                <li><a href="#projects" class="nav-link">Projeler</a></li>
+                <li><a href="#contact" class="nav-link">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section - Tam ekran giriş -->
+        <section class="hero section" id="hero">
+            <div class="hero-content container">
+                <p class="hero-greeting reveal">
+                    <span class="wave">👋</span> Merhaba, ben Berat
+                </p>
+                <h1 class="hero-title reveal">
+                    <span class="gradient-text">Berat Emin Hiçyılmaz</span>
+                </h1>
+                <p class="hero-subtitle reveal">
+                    Yazılımla ilgilenen öğrenci · Web geliştirme tutkunu
+                </p>
+                <p class="hero-description reveal">
+                    Web geliştirme ve teknoloji alanında kendimi geliştiriyorum.
+                    Modern arayüzler ve temiz kod ile dijital deneyimler tasarlıyorum.
+                </p>
+                <div class="hero-cta reveal">
+                    <a href="#projects" class="btn btn-primary glow">
+                        <i class="fa-solid fa-rocket"></i>
+                        Projelerimi Gör
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fa-solid fa-envelope"></i>
+                        İletişime Geç
+                    </a>
+                </div>
+                <div class="hero-scroll reveal">
+                    <a href="#about" class="scroll-down" aria-label="Aşağı kaydır">
+                        <span>Keşfet</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator" id="scroll-indicator" aria-hidden="true">
+                <div class="scroll-indicator-bar"></div>
+            </div>
+        </section>
+
+        <!-- Hakkımda bölümü -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">// hakkımda</span>
+                    <h2 class="section-title">Ben Kimim?</h2>
+                    <p class="section-subtitle">Yazılım yolculuğum ve tutkularım</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass reveal">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Yazılım İlgisi</h3>
+                        <p>
+                            Yazılım dünyasına olan merakım, problem çözme becerimi
+                            ve yaratıcılığımı bir araya getiriyor. Her gün yeni
+                            teknolojiler öğrenerek kendimi geliştiriyorum.
+                        </p>
+                    </div>
+
+                    <div class="about-card glass reveal">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3>Web Geliştirme</h3>
+                        <p>
+                            HTML, CSS ve JavaScript ile modern, responsive ve
+                            kullanıcı dostu web arayüzleri geliştiriyorum.
+                            Temiz kod ve iyi UX benim için öncelik.
+                        </p>
+                    </div>
+
+                    <div class="about-card glass reveal">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3>Teknoloji Tutkusu</h3>
+                        <p>
+                            Teknolojinin sınırlarını zorlamayı seviyorum. Açık
+                            kaynak projelere katkıda bulunmak ve toplulukla
+                            öğrenmek benim için büyük motivasyon kaynağı.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about-bio glass reveal">
+                    <div class="about-bio-content">
+                        <h3>Kısa Biyografi</h3>
+                        <p>
+                            Merhaba! Ben <strong>Berat Emin Hiçyılmaz</strong>. Yazılımla ilgilenen
+                            bir öğrenciyim ve web geliştirme alanında aktif olarak kendimi geliştiriyorum.
+                            Kod yazmayı, yeni projeler üretmeyi ve teknoloji dünyasındaki yenilikleri
+                            takip etmeyi seviyorum. Amacım, kullanıcı deneyimini ön planda tutan,
+                            performanslı ve estetik web uygulamaları geliştirmek.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="3">0</span>+
+                            <span class="stat-label">Proje</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="7">0</span>+
+                            <span class="stat-label">Teknoloji</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="100">0</span>%
+                            <span class="stat-label">Öğrenme Tutkusu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Yetenekler bölümü -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">// yetenekler</span>
+                    <h2 class="section-title">Teknik Yetenekler</h2>
+                    <p class="section-subtitle">Kullandığım teknolojiler ve araçlar</p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card glass reveal" data-skill="html">
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                        <h3>HTML</h3>
+                        <p>Semantik ve erişilebilir yapı</p>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="--level: 90%"></div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card glass reveal" data-skill="css">
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-css3-alt"></i>
+                        </div>
+                        <h3>CSS</h3>
+                        <p>Modern layout ve animasyonlar</p>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="--level: 85%"></div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card glass reveal" data-skill="js">
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-js"></i>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>İnteraktif web deneyimleri</p>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="--level: 80%"></div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card glass reveal" data-skill="php">
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-php"></i>
+                        </div>
+                        <h3>PHP</h3>
+                        <p>Sunucu taraflı geliştirme</p>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="--level: 75%"></div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card glass reveal" data-skill="mysql">
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3>MySQL</h3>
+                        <p>Veritabanı yönetimi</p>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="--level: 70%"></div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card glass reveal" data-skill="github">
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>Versiyon kontrol ve işbirliği</p>
+                        <div class="skill-level">
+                            <div class="skill-bar" style="--level: 85%"></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projeler bölümü -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">// projeler</span>
+                    <h2 class="section-title">Projelerim</h2>
+                    <p class="section-subtitle">Geliştirdiğim öne çıkan çalışmalar</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card glass reveal">
+                        <div class="project-image">
+                            <div class="project-placeholder smartcampus">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <span class="project-tag">Web App</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>SmartCampus</h3>
+                            <p>
+                                Kampüs yaşamını dijitalleştiren akıllı yönetim platformu.
+                                Ders programı, duyurular ve öğrenci hizmetlerini tek panelde toplar.
+                            </p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="SmartCampus GitHub">
+                                    <i class="fa-brands fa-github"></i> Kod
+                                </a>
+                                <a href="#" class="project-link" aria-label="SmartCampus Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass reveal">
+                        <div class="project-image">
+                            <div class="project-placeholder gamer">
+                                <i class="fa-solid fa-gamepad"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <span class="project-tag">Sosyal</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Gamer Message</h3>
+                            <p>
+                                Oyuncular için tasarlanmış modern mesajlaşma uygulaması.
+                                Gerçek zamanlı iletişim ve oyun odaklı kullanıcı deneyimi sunar.
+                            </p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="Gamer Message GitHub">
+                                    <i class="fa-brands fa-github"></i> Kod
+                                </a>
+                                <a href="#" class="project-link" aria-label="Gamer Message Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass reveal">
+                        <div class="project-image">
+                            <div class="project-placeholder coffeeshop">
+                                <i class="fa-solid fa-mug-hot"></i>
+                            </div>
+                            <div class="project-overlay">
+                                <span class="project-tag">E-Ticaret</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Coffee Shop</h3>
+                            <p>
+                                Kahve dükkanı için tasarlanmış modern web sitesi.
+                                Menü, ürün vitrini ve sipariş odaklı şık bir kullanıcı arayüzü sunar.
+                            </p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="Coffee Shop GitHub">
+                                    <i class="fa-brands fa-github"></i> Kod
+                                </a>
+                                <a href="#" class="project-link" aria-label="Coffee Shop Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- İletişim bölümü -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">// iletişim</span>
+                    <h2 class="section-title">Benimle İletişime Geç</h2>
+                    <p class="section-subtitle">Projeler veya işbirliği için ulaşın</p>
+                </div>
+
+                <div class="contact-grid">
+                    <a href="mailto:berat06203@gmail.com" class="contact-card glass reveal">
+                        <div class="contact-icon email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <h3>E-posta</h3>
+                        <p>berat06203@gmail.com</p>
+                        <span class="contact-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </a>
+
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-card glass reveal">
+                        <div class="contact-icon github">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>@berat-emin</p>
+                        <span class="contact-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </a>
+
+                    <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="contact-card glass reveal">
+                        <div class="contact-icon instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                        <h3>Instagram</h3>
+                        <p>@eminberat.06</p>
+                        <span class="contact-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">
+                    <span>&lt;</span> Berat <span>/&gt;</span>
+                </a>
+                <p class="footer-copy">
+                    &copy; <span id="year"></span> Berat Emin Hiçyılmaz. Tüm hakları saklıdır.
+                </p>
+            </div>
+
+            <div class="footer-social">
+                <a href="mailto:berat06203@gmail.com" class="social-link" aria-label="E-posta">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating AI yardım butonu -->
+    <button class="floating-ai" id="floating-ai" aria-label="Yardım asistanı">
+        <span class="floating-ai-pulse"></span>
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+        <span class="floating-ai-tooltip">Yardım</span>
+    </button>
+
+    <!-- AI yardım paneli -->
+    <div class="ai-panel" id="ai-panel" aria-hidden="true">
+        <div class="ai-panel-header glass">
+            <div class="ai-panel-title">
+                <i class="fa-solid fa-robot"></i>
+                <span>Asistan</span>
+            </div>
+            <button class="ai-panel-close" id="ai-panel-close" aria-label="Paneli kapat">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="ai-panel-body">
+            <p class="ai-greeting">Merhaba! Size nasıl yardımcı olabilirim?</p>
+            <div class="ai-quick-actions">
+                <button class="ai-action" data-target="#about">Hakkımda</button>
+                <button class="ai-action" data-target="#skills">Yetenekler</button>
+                <button class="ai-action" data-target="#projects">Projeler</button>
+                <button class="ai-action" data-target="#contact">İletişim</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ana JavaScript dosyası -->
+    <script src="js/script.js"></script>
+</body>
+</html>
